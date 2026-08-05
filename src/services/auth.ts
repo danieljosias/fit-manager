@@ -8,6 +8,7 @@ import {
 } from "firebase/auth";
 
 import { auth } from "../firebase/auth";
+import { signOut } from "firebase/auth";
 
 export async function signUp(
   name: string,
@@ -40,4 +41,8 @@ export async function signIn(
     email,
     password
   );
+}
+
+export async function logout() {
+  await signOut(auth);
 }

@@ -7,6 +7,8 @@ import {
   Button,
 } from "@chakra-ui/react";
 
+import { useNavigate } from "react-router-dom";
+
 const colorPalette = ["red", "blue", "green", "yellow", "purple", "orange"]
 
 const pickPalette = (name: string) => {
@@ -15,6 +17,13 @@ const pickPalette = (name: string) => {
 }
 
 export function Header() {
+
+  const navigate = useNavigate()
+
+  function handleLogout (){
+    navigate('/signin')
+  }
+
   return (
     <Flex
       h="72px"
@@ -37,6 +46,7 @@ export function Header() {
 
         <Button
         bg="blue.500"
+        onClick={handleLogout}
         >
           Logout
         </Button>
