@@ -1,9 +1,7 @@
-import React from 'react'
+// pages/Signup/index.tsx
 
-const Signup = () => {
-  return (
-    <div>Signup</div>
-  )
+import { SignupForm } from "./SignupForm.tsx";
+
+export default function Signup() {
+  return <SignupForm />;
 }
-
-export default Signup
