@@ -3,6 +3,8 @@
 import {
   createUserWithEmailAndPassword,
   updateProfile,
+  signInWithEmailAndPassword,
+  
 } from "firebase/auth";
 
 import { auth } from "../firebase/auth";
@@ -27,4 +29,15 @@ export async function signUp(
     }
   );
 
+}
+
+export async function signIn(
+  email: string,
+  password: string
+) {
+  return signInWithEmailAndPassword(
+    auth,
+    email,
+    password
+  );
 }
