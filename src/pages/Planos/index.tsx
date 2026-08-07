@@ -113,7 +113,7 @@ export default function Planos() {
         align="center"
         mb={8}
       >
-        <Heading size="xl">
+        <Heading size="xl" color="blue">
           Planos
         </Heading>
 
